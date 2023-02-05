@@ -18,4 +18,5 @@
 | Документация |  https://drive.google.com/drive/folders/1hjneDyxNWCiRY6CaHgPTZpJ0eP83QO59 |
 | Репозиторий | https://github.com/Legendary2/GB_CommandProgCPP_team3/tree/develop  |
 | Канбан-доска | https://github.com/users/Legendary2/projects/5 |
+| Ветка первого релиза|https://github.com/Legendary2/GB_CommandProgCPP_team3/tree/develop|
 | ТЗ | https://docs.google.com/document/d/1hr4KDpOtBPyhKtTcPFCkK8MW4nARVoYz/edit |
