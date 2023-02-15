@@ -1,3 +1,4 @@
+# Домашняя страница | Команда №3
 # ПО `THare`
 ![Mon projet](https://user-images.githubusercontent.com/78610228/216779459-b074b37c-a1c7-4efb-86aa-44c8e7260b96.png)
 
