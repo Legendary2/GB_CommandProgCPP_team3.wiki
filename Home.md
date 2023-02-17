@@ -25,4 +25,4 @@
 | [Ветка второго релиза](https://github.com/Legendary2/GB_CommandProgCPP_team3/tree/develop_r2) |
 | [Архитектура](https://drive.google.com/file/d/1fHrie8NwHo9Rwh6oVwkdd-r8OWGRcg5S/view?usp=share_link) |
 | [Техническое задание](https://docs.google.com/document/d/1hr4KDpOtBPyhKtTcPFCkK8MW4nARVoYz/edit) |
-| [Пользовательские истории](https://docs.google.com/spreadsheets/d/1ZAlRAmyAtYj41jMSkwJrqdNythfPlkgTog18RLdZIWY/edit?usp=share_link |
+| [Пользовательские истории](https://docs.google.com/spreadsheets/d/1ZAlRAmyAtYj41jMSkwJrqdNythfPlkgTog18RLdZIWY/edit?usp=share_link) |
