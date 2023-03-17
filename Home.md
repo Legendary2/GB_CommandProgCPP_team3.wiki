@@ -20,6 +20,7 @@
 | [Первый релиз](https://github.com/Legendary2/GB_CommandProgCPP_team3/releases/tag/v.0.1.0) |
 | [Второй релиз](https://github.com/Legendary2/GB_CommandProgCPP_team3/releases/tag/v.0.5.0) |
 | [Финальный релиз](https://github.com/Legendary2/GB_CommandProgCPP_team3/releases/tag/v.1.0.0) |
+| [Тесты](https://docs.google.com/spreadsheets/d/1z80FhoOXUFHhFkG1sFqQD4jDQcz05TG-/edit?usp=share_link&ouid=108708398095368132802&rtpof=true&sd=true) |
 | [Рабочий процесс Команды №3](https://drive.google.com/file/d/1KAaR9hctvW2iiWwgqO0asiC_NJ4L_I4n/view?usp=share_link) |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Документация](https://drive.google.com/drive/folders/1hjneDyxNWCiRY6CaHgPTZpJ0eP83QO59)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | [Репозиторий](https://github.com/Legendary2/GB_CommandProgCPP_team3) |
