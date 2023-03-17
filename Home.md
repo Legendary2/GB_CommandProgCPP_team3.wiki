@@ -19,12 +19,12 @@
 |:----------:|
 | [Первый релиз](https://github.com/Legendary2/GB_CommandProgCPP_team3/releases/tag/v.0.1.0) |
 | [Второй релиз](https://github.com/Legendary2/GB_CommandProgCPP_team3/releases/tag/v.0.5.0) |
+| [Финальный релиз](https://github.com/Legendary2/GB_CommandProgCPP_team3/releases/tag/v.1.0.0) |
 | [Рабочий процесс Команды №3](https://drive.google.com/file/d/1KAaR9hctvW2iiWwgqO0asiC_NJ4L_I4n/view?usp=share_link) |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Документация](https://drive.google.com/drive/folders/1hjneDyxNWCiRY6CaHgPTZpJ0eP83QO59)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | [Репозиторий](https://github.com/Legendary2/GB_CommandProgCPP_team3) |
 | [Канбан-доска](https://github.com/users/Legendary2/projects/5) |
 | [Спринты](https://github.com/users/Legendary2/projects/5/views/9) |
-| [Ветка третьего релиза](https://github.com/Legendary2/GB_CommandProgCPP_team3/tree/develop_r3) |
 | [Архитектура](https://drive.google.com/file/d/1fHrie8NwHo9Rwh6oVwkdd-r8OWGRcg5S/view?usp=share_link) |
 | [Техническое задание](https://docs.google.com/document/d/1hr4KDpOtBPyhKtTcPFCkK8MW4nARVoYz/edit) |
 | [Пользовательские истории](https://docs.google.com/spreadsheets/d/1ZAlRAmyAtYj41jMSkwJrqdNythfPlkgTog18RLdZIWY/edit?usp=share_link) |
